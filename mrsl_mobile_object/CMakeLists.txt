@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 2.8.12)
 project(mrsl_mobile_object)
+set(CMAKE_CXX_STANDARD 14)
 
 find_package(catkin REQUIRED COMPONENTS roscpp gazebo_ros kr_mav_msgs gazebo_dev)
 

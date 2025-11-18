@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 2.8.12)
 project(mrsl_quadrotor_simulator)
+set(CMAKE_CXX_STANDARD 14)
 
 find_package(catkin REQUIRED COMPONENTS roscpp gazebo_ros gazebo_dev kr_mav_msgs)
 
